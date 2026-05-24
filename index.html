@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Ti ❤️</title>
+
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    overflow-y:auto;
+    overflow-x:hidden;
+    font-family:Arial;
+    color:white;
+    padding:20px 0;
+}
+
+.card{
+    text-align:center;
+    padding:30px;
+    width:85%;
+    max-width:800px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    box-shadow:0 0 30px rgba(255,255,255,0.1);
+    animation:fade 1.5s ease;
+
+    max-height:90vh;
+    overflow-y:auto;
+}
+
+h1{
+    color:#ff7aa2;
+}
+
+p{
+    font-size:18px;
+    line-height:1.5;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:20px;
+    background:#ff4d88;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.hearts{
+    position:absolute;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    top:0;
+    left:0;
+}
+
+.heart{
+    position:absolute;
+    color:#ff4d88;
+    animation:float 6s linear infinite;
+    font-size:20px;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-10vh);
+        opacity:0;
+    }
+}
+
+@keyframes fade{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="card">
+    <h1>Perdóname ❤️</h1>
+
+    <p>
+        <p>
+Sé que cometí errores...<br><br>
+
+Pero también sé que eres una de las personas más importantes para mí.
+No quiero perderte. Sé que ahora desconfías de mí, que te fallé, y que más que nada te duele el hecho de que te mentí... y lo lamento de corazón. Nunca quise lastimarte.<br><br>
+
+Ahora entiendo que por una idea estúpida y por miedo terminé haciéndote daño, y de verdad lo lamento muchísimo. Yo sí confío en ti, yo sí te amo demasiado y nunca quise hacerte sentir así.<br><br>
+
+De corazón espero que algún día logres perdonarme. Me esforzaré por ganarme tu confianza otra vez, porque sé que con palabras no basta. No estuvo para nada bien lo que hice y te prometo que no se volverá a repetir.<br><br>
+
+Jamás pensé algo malo de ti, jamás pensé que fueras tonta ni nada parecido. Para mí eres y siempre serás una de las personas más importantes de mi vida.<br><br>
+
+Te amo mucho, Sabrina ❤️<br><br>
+
+Y te juro que no volverá a pasar. Solo te pido que no tomes decisiones apresuradas y que no me veas con malos ojos, porque sigo amándote con todo mi corazón y realmente lamento haberte lastimado.<br><br>
+
+🌙
+</p>
+    </p>
+
+    <button onclick="window.open('https://canva.link/vmn9gb38viuojmw', '_blank')">
+    Tengo algo para ti ❤️
+</button>
+</div>
+
+<script>
+function mensaje(){
+    alert("Prometo esforzarme más por nosotros ❤️");
+}
+
+const hearts = document.querySelector(".hearts");
+
+setInterval(()=>{
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="❤";
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(Math.random()*20+15)+"px";
+
+    hearts.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+
+},300);
+</script>
+
+</body>
+</html>
